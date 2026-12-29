@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Judith Ohaji</title>
+<meta property="og:title" content="Judith Ohaji, data analyst">
+<meta property="og:description" content="Three data projects, a few games, and a friend quiz.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://judy-u.github.io/">
+<meta property="og:image" content="https://judy-u.github.io/images/graduation.jpg">
+<meta name="description" content="Judith Ohaji, data analyst in Poland. Projects in Python, SQL, machine learning and Power BI.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Montserrat:wght@400;500;700&family=Pinyon+Script&display=swap">
+<style>
+:root{--wine:#3f0b1c;--red:#7d2540;--rose:#b9667c;--blush:#efdce1;--hot:#f0408c;--pale:#fbc6d8;--ink:#160a0e;
+--serif:"Bodoni Moda",Didot,"Times New Roman",serif;--script:"Pinyon Script","Snell Roundhand",cursive}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;color-scheme:light;background:var(--ink);color:var(--ink);font:16px/1.65 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,figure{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:.95}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:5px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.in{max-width:1240px;margin:auto}
+.pad{padding:clamp(56px,8vw,120px) max(5vw,20px)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;font:700 15px Montserrat,system-ui,sans-serif;text-decoration:none;border:1.5px solid currentColor;background:none;color:inherit;cursor:pointer}
+.btn.full{background:var(--hot);border-color:var(--hot);color:var(--ink)}
+@media(hover:hover){.btn:hover{background:#fff;border-color:#fff;color:var(--ink)}}
+nav{display:flex;align-items:center;gap:0 28px;padding:4px max(3vw,16px);background:var(--ink);color:#fff;font-weight:500}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+@media(hover:hover){nav a:hover{color:var(--pale)}}
+nav a:first-child{margin-right:auto;font:400 30px/1 var(--script);color:var(--pale)}
+
+.wall{position:relative;height:max(680px,calc(100svh - 52px));max-height:1000px;overflow:hidden;background:var(--red)}
+.t{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);container-type:size;overflow:hidden;box-shadow:0 10px 30px #16060b59;transition:left .7s,top .7s,width .7s,height .7s}
+.t img{width:100%;height:100%;object-fit:cover}
+.t p{height:100%;display:flex;flex-direction:column;justify-content:center;padding:7cqmin 8cqmin;font:400 min(10.5cqw,13cqh)/1.12 var(--serif)}
+.t small{display:block;margin-bottom:.6em;font:700 max(12px,.42em)/1.3 Montserrat,system-ui,sans-serif}
+.s1{--x:0%;--y:0%;--w:34%;--h:100%;background:linear-gradient(160deg,var(--pale),var(--hot) 75%);box-shadow:none}
+.s2{--x:66%;--y:0%;--w:34%;--h:64%;z-index:1}
+.s3{--x:31%;--y:0%;--w:18%;--h:26%;z-index:2}
+.s4{--x:48%;--y:0%;--w:20%;--h:26%;z-index:3}
+.s5{--x:30%;--y:74%;--w:18%;--h:26%;z-index:3}
+.s6{--x:48%;--y:74%;--w:22%;--h:26%;z-index:2}
+.s7{--x:69%;--y:54%;--w:17%;--h:46%;z-index:4}
+.s8{--x:84%;--y:40%;--w:16%;--h:60%;z-index:3}
+.me{position:absolute;z-index:7;bottom:0;left:1%;height:97%;width:30%;object-fit:contain;object-position:left bottom;pointer-events:none;filter:drop-shadow(0 10px 22px #16060b66)}
+.black{background:#0b0a0b;color:#fff}
+.lyric{background:var(--pale)}.lyric p{font:700 min(10.5cqw,13cqh)/1.2 Montserrat,system-ui,sans-serif}
+.sand{background:#e7dfd3;color:#8a4a30}.sand p{text-align:center;font-size:min(17cqw,20cqh);line-height:1}
+.white{background:#fff}.white p{font:500 min(12.5cqw,17cqh)/1.25 Montserrat,system-ui,sans-serif;text-align:center}
+.verse{background:#f29abd}
+.mark{background:#fff}.mark p{display:block;align-content:center;font-size:min(10.5cqw,14cqh);line-height:1.4}.mark span{background:#fcdff0;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:.05em .15em}
+.name{position:absolute;z-index:6;left:27%;top:50%;transform:translateY(-50%);width:44%;min-height:48%;padding:clamp(20px,2.4vw,40px) clamp(20px,2.4vw,40px) clamp(20px,2.4vw,40px) 5.5%;display:flex;flex-direction:column;justify-content:center;color:#fff;background:linear-gradient(115deg,var(--wine) 25%,var(--red) 75%,var(--rose));box-shadow:0 20px 60px #16060b99}
+h1 b{display:block;font-weight:400;font-size:clamp(56px,8.6vw,136px);line-height:.9;letter-spacing:-.045em;margin-left:-.04em}
+h1 i{display:block;font:400 clamp(48px,5.8vw,94px)/.8 var(--script);color:#ff9cc3;text-align:right;margin-top:-.2em;text-shadow:0 0 22px #ff5c9e8c}
+.name p{margin-top:22px;font-size:18px;line-height:1.5;max-width:34em}
+
+.about{background:var(--blush)}
+.about .in{display:grid;grid-template-columns:auto minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px)}
+.side{writing-mode:vertical-rl;transform:rotate(180deg);font-size:clamp(64px,8.5vw,124px);letter-spacing:-.04em;color:var(--red);text-align:center;white-space:nowrap}
+.line{border-left:2px solid var(--wine);padding-left:28px;display:grid;gap:30px;align-content:center}
+.line div{position:relative}
+.line div::before{content:"";position:absolute;left:-36px;top:9px;width:14px;height:14px;border-radius:50%;background:var(--wine)}
+.line dt{font:400 28px/1.2 var(--serif);color:var(--wine);margin-bottom:6px}
+.photo{width:100%;height:100%;min-height:420px;object-fit:cover}
+
+.case{overflow:hidden}
+.case .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(28px,5vw,80px);align-items:center}
+.case h2 b{display:block;font-weight:500;font-size:clamp(84px,13vw,190px);line-height:.86;letter-spacing:-.05em;color:var(--hot);margin-left:-.04em}
+.case h2 i{display:block;font:400 clamp(42px,5vw,72px)/1 var(--script);margin-top:-.32em;padding-left:1.4em}
+.case p{margin-top:22px;max-width:36em}
+.case strong.big{display:block;margin-top:26px;font:400 clamp(44px,5vw,68px)/1 var(--serif)}
+.k{background:var(--ink);color:#fff}
+.p{background:var(--pale)}
+.g{background:linear-gradient(105deg,var(--hot) -10%,var(--red) 45%,var(--ink) 95%);color:#fff}
+.g h2 b{color:#fff}.g h2 i{color:var(--pale)}
+.g .btn.full{background:#fff;border-color:#fff}.g .btn.full:hover{background:var(--pale);border-color:var(--pale)}
+.p h2 b{color:var(--red)}.p .btn.full{background:var(--wine);border-color:var(--wine);color:#fff}
+.lap{padding:10px 10px 0;background:#222;border-radius:14px 14px 0 0;box-shadow:0 30px 60px #0009}
+.lap img{width:100%;height:auto;background:#fff}
+.base{height:16px;margin:0 -4%;border-radius:0 0 14px 14px;background:linear-gradient(#e8e3e5,#9b9296)}
+.tilt{transform:rotate(3deg)}
+.p .in{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}.p figure{order:-1;transform:rotate(-3deg)}
+.p .lap{box-shadow:0 30px 60px #3f0b1c66}
+.fon{width:min(300px,78%);margin:auto;padding:12px;border-radius:42px;background:#0b0a0b;box-shadow:0 0 0 2px #6b6166,0 40px 70px #000a;transform:rotate(6deg)}
+.fon img{width:100%;height:auto;border-radius:31px}
+
+.bye{background:linear-gradient(115deg,var(--wine) 25%,var(--red) 75%,var(--rose));color:#fff}
+.bye .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,5vw,80px);align-items:center}
+.bye img{width:100%;height:clamp(380px,42vw,560px);object-fit:cover}
+.bye h2{font-size:clamp(72px,11vw,160px);letter-spacing:-.05em}
+.bye h2 i{display:block;font:400 .82em/.8 var(--script);letter-spacing:0;margin:-.12em 0 0 .7em;color:#ff9cc3}
+.bye p{margin-top:26px;font-size:18px}
+
+.ticker{background:var(--hot);color:var(--ink);overflow:hidden;white-space:nowrap;padding:12px 0;font:400 30px/1.2 var(--serif)}
+.ticker div{display:inline-block;animation:run 38s linear infinite}
+.ticker span{padding-right:36px}
+@keyframes run{to{transform:translateX(-50%)}}
+.play{color:#fff;background:var(--ink)}
+.play h2,.story h2,.cards h2,.pull h2{font-size:clamp(46px,6.6vw,92px);letter-spacing:-.035em}
+.play h2 i,.story h2 i,.cards h2 i,.pull h2 i{font:400 1.02em/.8 var(--script);letter-spacing:0}
+.lead{margin-top:16px;font-size:18px;max-width:38em}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.pick{min-height:46px;padding:0 20px;border:1.5px solid currentColor;background:none;color:inherit;font:700 15px Montserrat,system-ui,sans-serif;cursor:pointer}
+.pick[aria-pressed=true]{background:var(--hot);border-color:var(--hot);color:var(--ink)}
+.time{background:linear-gradient(115deg,var(--wine) 25%,var(--red) 80%,var(--rose))}
+.time .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);align-items:center}
+.time h2 i,.play h2 i{color:#ff9cc3}
+.now{margin-top:28px;font:400 clamp(60px,8vw,108px)/1 var(--serif);letter-spacing:-.04em;font-variant-numeric:lining-nums}
+.when{font-weight:700;font-size:20px}
+#note{min-height:5em;margin-top:12px;font-size:17px}
+.graph{width:100%;height:300px;display:block;overflow:visible}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--hot);cursor:pointer}
+.ends{display:flex;justify-content:space-between;font-size:14px}
+.src{font-size:14px;margin-top:14px;opacity:.85}
+.accts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.acct{text-align:left;background:#fff;color:var(--ink);border:0;padding:22px;font:500 16px/1.4 Montserrat,system-ui,sans-serif;cursor:pointer;display:flex;flex-direction:column;gap:9px}
+.acct b{font:400 30px/1.1 var(--serif);margin-bottom:6px}
+.acct span{display:flex;justify-content:space-between;gap:10px;border-top:1px solid #e6d3da;padding-top:8px}
+.acct:disabled{cursor:default;color:var(--ink)}
+.acct.yes{background:var(--hot)}.acct.yes span{border-color:#160a0e40}.acct.no{opacity:.45}
+.say{min-height:132px;margin-top:24px}
+.say p{font-size:18px;max-width:44em}
+.say strong{font:400 32px/1.2 var(--serif);display:block;margin-bottom:6px;color:#ff9cc3}
+.say .btn{margin-top:16px}
+.story{background:var(--pale);overflow:hidden}
+.story h2{color:var(--red)}
+.road{display:flex;gap:18px;margin-top:34px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-color:var(--red) transparent}
+.road article{flex:0 0 min(310px,78vw);scroll-snap-align:start;background:#fff;padding:26px;min-height:340px;display:flex;flex-direction:column}
+.road article:nth-child(even){background:var(--wine);color:#fff}
+.road b{font:400 52px/1 var(--serif);letter-spacing:-.03em;color:var(--hot)}
+.road h3{font-size:27px;line-height:1.1;margin:auto 0 10px}
+.road .shot{padding:0;position:relative}
+.road .shot img{width:100%;height:100%;position:absolute;object-fit:cover;object-position:35% 20%}
+.road a{font-weight:700;margin-top:12px;min-height:44px;display:flex;align-items:center}
+.cards{background:var(--ink);color:#fff}
+.cards h2 i{color:var(--hot)}
+.flips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:34px}
+.flip{height:230px;border:0;padding:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;perspective:1000px}
+.flip>span{position:relative;display:block;height:100%;transform-style:preserve-3d;transition:transform .6s}
+.flip[aria-pressed=true]>span{transform:rotateY(180deg)}
+.flip>span>span{position:absolute;inset:0;padding:24px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;align-items:flex-end}
+.front{background:var(--hot);color:var(--ink);font:400 clamp(30px,3.6vw,46px)/1 var(--serif)}
+.flip:nth-child(3n+2) .front{background:var(--pale)}.flip:nth-child(3n) .front{background:var(--red);color:#fff}
+.back{transform:rotateY(180deg);background:#fff;color:var(--ink);font-size:17px;line-height:1.5}
+.pull{background:var(--blush)}
+.pull .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,60px);align-items:center}
+.pull h2{color:var(--wine)}.pull h2 i{color:var(--red);display:block}
+.pull>.in>img{width:100%;height:440px;object-fit:cover;object-position:50% 30%}
+.deck{height:420px;width:100%;max-width:310px;margin:auto;position:relative}
+.deck::before,.deck::after{content:"";position:absolute;inset:0;background:var(--rose);transform:rotate(6deg)}
+.deck::after{background:var(--red);transform:rotate(-4deg)}
+.deck .t{z-index:1;position:absolute;inset:0;width:100%;height:100%;background:var(--wine);color:#fff}
+.deck .t p{font-size:36px;line-height:1.15;padding:30px}
+.deck .t.start p{font:400 96px/1 var(--script);color:#ff9cc3;text-align:center}
+.deck .t.pop{animation:pop .5s}
+@keyframes pop{from{transform:rotateY(90deg) translateY(-24px)}}
+.kiss{position:relative;border:0;padding:0;background:none;cursor:pointer;display:block;width:100%;color:#fff;font:700 15px Montserrat,system-ui,sans-serif}
+.kiss em{position:absolute;left:14px;bottom:14px;background:var(--wine);font-style:normal;padding:10px 14px}
+.heart{position:absolute;left:56%;top:32%;color:var(--hot);pointer-events:none;animation:fly 2.2s ease-out forwards}
+@keyframes fly{to{transform:translate(var(--dx),-300px) rotate(var(--r));opacity:0}}
+@media(hover:hover) and (pointer:fine){.wall .t:not(.s1){cursor:grab;user-select:none}.wall .t.held{cursor:grabbing;transition:none;z-index:8}}
+
+[hidden]{display:none!important}
+.fun h2{font-size:clamp(46px,6.6vw,92px);letter-spacing:-.035em}.fun h2 i{font:400 1.02em/.8 var(--script);letter-spacing:0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.sand2{background:#e7dfd3}.sand2 h2 i{color:var(--red)}
+.dark{background:var(--ink);color:#fff}.dark h2 i,.wineb h2 i{color:#ff9cc3}
+.wineb{background:linear-gradient(115deg,var(--wine) 25%,var(--red) 80%,var(--rose));color:#fff}
+.pink2{background:var(--pale)}.pink2 h2 i{color:var(--red)}
+.hot2{background:var(--hot)}
+.spots{position:relative;max-width:520px;margin:auto;width:100%}
+.spots img{width:100%}
+.spot{position:absolute;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;border:3px solid #fff;background:var(--hot);color:var(--ink);font:400 22px/1 system-ui;cursor:pointer;box-shadow:0 0 0 6px #f0408c59}
+.spot[aria-pressed=true]{background:#fff;color:var(--hot);border-color:var(--hot)}
+.out{margin-top:26px;min-height:190px;padding-top:20px;border-top:2px solid currentColor}
+.out b{display:block;font:400 clamp(30px,3.4vw,42px)/1.1 var(--serif);margin-bottom:10px}
+.out p{font-size:18px;max-width:34em}
+.out .btn{margin-top:14px}
+.flash{position:relative;max-width:460px;margin:auto;width:100%;overflow:hidden}
+.flash img{width:100%;transition:filter .3s}.flash.hide img{filter:blur(26px)}
+.guess{font:400 84px/1 var(--serif);font-variant-numeric:lining-nums;margin-top:18px}
+.toggle{display:flex;flex-wrap:wrap;margin:24px 0 30px}
+.about .hello{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,64px)}
+.hello .top{font-size:clamp(46px,6.6vw,92px);letter-spacing:-.035em;color:var(--wine)}
+.hello .top i{font:400 1.02em/.8 var(--script);letter-spacing:0;color:var(--red)}
+.hello .lead{max-width:44em}
+.side2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start}
+.side2[hidden]{display:none}.pics{display:grid;gap:18px}.pics img{width:100%;height:clamp(380px,36vw,460px);object-fit:cover}
+.side2 .photo{height:100%;max-height:580px;object-position:50% 80%}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--hot)}
+.nums p{padding:clamp(26px,4vw,54px) clamp(16px,2.4vw,34px);font-weight:500;line-height:1.4}
+.nums p:nth-child(even){background:var(--pale)}
+.nums b{display:block;font:400 clamp(40px,5.2vw,76px)/1 var(--serif);letter-spacing:-.04em;font-variant-numeric:lining-nums;margin-bottom:10px}
+details{border-top:1.5px solid currentColor}details:last-of-type{border-bottom:1.5px solid currentColor}
+summary{cursor:pointer;font:400 clamp(25px,2.8vw,36px)/1.15 var(--serif);padding:20px 44px 20px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:14px;color:var(--hot);font:700 34px/1.2 Montserrat,system-ui,sans-serif}details[open] summary::after{content:"–"}
+details p{padding:0 0 22px;font-size:17px;max-width:38em}
+.mem{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:30px}
+.mem button{aspect-ratio:3/4;border:0;padding:0;background:var(--wine);cursor:pointer;overflow:hidden;color:#ff9cc3;font:400 54px/1 var(--script)}
+.mem img{width:100%;height:100%;object-fit:cover}
+.mem button.done{outline:4px solid var(--hot)}
+.quiz{background:#fff;color:var(--ink);padding:clamp(24px,4vw,52px);margin-top:32px;min-height:380px}
+.quiz .q{font:400 clamp(28px,3.6vw,46px)/1.12 var(--serif);margin:8px 0 24px;max-width:20em}
+.quiz .opts{display:grid;gap:12px}
+.quiz .opts button{min-height:56px;text-align:left;padding:12px 20px;border:1.5px solid var(--ink);background:none;color:inherit;font:500 17px/1.35 Montserrat,system-ui,sans-serif;cursor:pointer}
+.quiz .opts .yes{background:var(--hot);border-color:var(--hot);font-weight:700}.quiz .opts .no{opacity:.5}
+.quiz input{width:100%;max-width:340px;height:52px;font:500 17px Montserrat,system-ui,sans-serif;padding:0 16px;border:1.5px solid var(--ink);border-radius:0;color:inherit;background:#fff}
+.quiz label{display:block;font-weight:700;margin:20px 0 8px}
+.pass{background:linear-gradient(115deg,var(--wine) 25%,var(--red) 75%,var(--rose));color:#fff;padding:30px;max-width:520px;margin-top:22px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between}
+.pass b{font:400 64px/1.05 var(--script);color:#ff9cc3;overflow-wrap:anywhere}
+.cvp{display:block;box-shadow:0 26px 60px #3f0b1c59;transform:rotate(-3deg);width:min(440px,94%);margin:auto}
+.cvl{margin-top:24px;display:grid;gap:14px;font-size:17px}.cvl dt{font-weight:700;color:var(--red)}
+.call{width:min(330px,100%);min-height:600px;margin:auto;border-radius:46px;background:#0b0a0b;color:#fff;box-shadow:0 0 0 3px #6b6166,0 40px 70px #0008;padding:64px 30px 44px;display:flex;flex-direction:column;text-align:center}
+.call b{font:400 42px/1.05 var(--serif)}.call p{margin-top:12px}
+.call div{margin-top:auto;display:flex;justify-content:space-between}
+.call button{width:86px;border:0;background:none;color:#fff;font:500 16px Montserrat,system-ui,sans-serif;cursor:pointer;padding:0;transition:transform .4s,opacity .4s}
+.call button span{display:grid;place-items:center;width:78px;height:78px;margin:0 auto 10px;border-radius:50%;background:#ff3b30}
+.call button:last-child span{background:#04c94f}
+.call svg{width:36px;fill:#fff}.call button:first-child svg{transform:rotate(135deg)}
+.sec{position:relative;overflow:clip}
+.hh{position:absolute;z-index:9;width:44px;height:44px;border:0;background:none;font:400 24px/1 system-ui;cursor:pointer;color:var(--hot);opacity:.75}
+.hot2 .hh,.nums+.hh{color:var(--wine)}.hh.got{opacity:1;transform:scale(1.5);pointer-events:none}
+.hunt{position:fixed;z-index:20;right:14px;bottom:14px;background:var(--ink);color:#fff;border:1.5px solid var(--hot);min-height:44px;padding:0 16px;font:700 15px Montserrat,system-ui,sans-serif;cursor:pointer}
+.hunt b,.hunt span{color:var(--hot)}.hunt i{font-style:normal}
+.toast{position:fixed;z-index:21;right:14px;bottom:68px;width:min(330px,calc(100vw - 28px));background:#fff;color:var(--ink);padding:18px 20px;box-shadow:0 14px 40px #0007;font-weight:500}
+.bar{position:fixed;z-index:22;top:0;left:0;height:5px;width:100%;background:var(--hot);transform:scaleX(0);transform-origin:left}
+.rain{position:fixed;z-index:30;top:-50px;color:var(--hot);pointer-events:none;animation:rain 3s linear forwards}
+@keyframes rain{to{transform:translateY(112vh) rotate(200deg)}}
+
+@media(max-width:820px){
+.wall{height:1010px;max-height:none}
+.s1{--w:56%;--h:40%}.s2{--x:38%;--y:62%;--w:62%;--h:19%}
+.s3{--x:54%;--y:0%;--w:46%;--h:14%}.s4{--x:54%;--y:14%;--w:46%;--h:14%}
+.s5{--x:0%;--y:65.5%;--w:40%;--h:15%}.s6{--x:0%;--y:80%;--w:40%;--h:20%}
+.s7{--x:39%;--y:78%;--w:32%;--h:22%}.s8{--x:70%;--y:78%;--w:30%;--h:22%}
+.me{z-index:5;top:10px;bottom:auto;left:0;height:440px;width:56%;object-position:center top}
+.name{left:4%;top:28%;transform:none;width:92%;min-height:36%;padding:24px 22px}
+h1 b{font-size:min(20vw,120px)}h1 i{font-size:min(15vw,90px)}
+.name p{margin-top:20px;font-size:17px}
+.about .in{grid-template-columns:auto minmax(0,1fr);gap:20px}.photo{grid-column:1/-1;height:auto;min-height:0}
+.line{padding-left:22px}.line div::before{left:-30px}
+.case .in,.p .in,.bye .in{grid-template-columns:minmax(0,1fr)}.p figure{order:0}
+.case h2 b{font-size:min(25vw,150px)}
+}
+@media(max-width:820px){.time .in,.accts{grid-template-columns:minmax(0,1fr)}.acct{gap:6px;padding:18px 20px}.flips{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.flip{height:215px}.flip>span>span{padding:16px}.back{font-size:15px;line-height:1.4}.flip:nth-child(n) .front{background:var(--hot);color:var(--ink)}.flip:nth-child(4n+2) .front,.flip:nth-child(4n+3) .front{background:var(--pale)}.pull .in{grid-template-columns:minmax(0,1fr)}.graph{height:220px}.ticker{font-size:24px}}
+@media(max-width:820px){.two,.side2{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.nums p:nth-child(4n+3){background:var(--pale)}.nums p:nth-child(4n){background:var(--hot)}.mem{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.about .hello{grid-template-columns:minmax(0,1fr)}.hello .side,.hunt i{display:none}.out{min-height:170px}}
+@media(max-width:480px){nav{gap:0 16px;font-size:15px}.side{font-size:60px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.t,.flip>span{transition:none}.ticker div,.deck .t.pop,.heart{animation:none}.heart,.rain{display:none}}
+</style>
+</head>
+<body>
+<header id="top">
+<nav aria-label="Main"><a href="#top"><span class="nm">Judith</span></a><a href="#projects">Projects</a><a href="#about">About</a><a href="#friend">Play</a><a href="#cv">CV</a></nav>
+<div class="wall" id="wall">
+<div class="t s1"></div>
+<div class="t s2" data-g="photo"><img src="images/zloty.png" alt="" style="object-position:left bottom"></div>
+<div class="t s3 black"><p>She's not just pretty code, she's the whole program.</p></div>
+<div class="t s4 sand"><p>Black Women in tech.</p></div>
+<div class="t s5 white"><p>Relax diva, you're going to be a data scientist</p></div>
+<div class="t s6 mark"><p><span>If it's <em>meant</em> for you, it will find its way to you.</span></p></div>
+<div class="t s7" data-g="photo"><img src="images/graduation.jpg" alt="Judith in a graduation cap and gown, holding a diploma folder" style="object-position:40% 25%"></div>
+<div class="t s8" data-g="photo"><img src="images/flowers.jpg" alt="Judith in a mirror under pink hanging flowers" style="object-position:60% 80%"></div>
+<img class="me" src="images/cutout.webp" alt="Judith in glasses and a burgundy top">
+<div class="name">
+<h1><b>Portfolio</b><i>Judith Ohaji</i></h1>
+<p>I'm a data analyst who turns raw data into things people can use. Only friends call me Judy.</p>
+<div class="btns"><a class="btn full" href="#projects">See my projects</a><button class="btn" id="shuffle" type="button">Shuffle the wall</button></div>
+</div>
+</div>
+<div class="ticker" aria-hidden="true"><div><span>Ask better questions ♥</span><span>Clean the messy data ♥</span><span>Find the story ♥</span><span>Show it so everyone gets it ♥</span><span>Ask better questions ♥</span><span>Clean the messy data ♥</span><span>Find the story ♥</span><span>Show it so everyone gets it ♥</span><span>Ask better questions ♥</span><span>Clean the messy data ♥</span><span>Find the story ♥</span><span>Show it so everyone gets it ♥</span><span>Ask better questions ♥</span><span>Clean the messy data ♥</span><span>Find the story ♥</span><span>Show it so everyone gets it ♥</span></div></div>
+</header>
+<div class="bar" id="bar" aria-hidden="true"></div>
+
+<main>
+<div id="projects">
+<section class="case k pad"><div class="in">
+<div><h2><b>Złoty</b><i>and inflation</i></h2>
+<strong class="big">17.2%</strong>
+<p style="margin-top:4px">Poland's inflation peak, February 2023.</p>
+<p>Python collects and checks live data from two public APIs, and Power BI turns it into a dashboard that can be refreshed at any time.</p>
+<div class="btns"><a class="btn full" href="https://github.com/Judy-u/zloty-inflation-dashboard">See the code</a></div></div>
+<figure class="tilt"><div class="lap"><img src="images/zloty.png" width="1315" height="706" alt="Power BI dashboard of the euro, pound and dollar in zloty, and inflation in Poland, 2019 to 2026"></div><div class="base"></div></figure>
+</div></section>
+
+<section class="play time pad" id="play"><div class="in">
+<div><h2>Money <i>time machine</i></h2>
+<p class="lead">You land in Poland with 100 in your pocket. Pick your money, then slide through the years.</p>
+<div class="row" id="cur" style="margin-top:22px"><button class="pick" type="button" data-c="EUR" aria-pressed="true">Euro</button><button class="pick" type="button" data-c="GBP" aria-pressed="false">Pound</button><button class="pick" type="button" data-c="USD" aria-pressed="false">Dollar</button></div>
+<p class="now" id="now"></p><p class="when" id="when"></p><p id="note" aria-live="polite"></p></div>
+<div><svg class="graph" id="graph" role="img" aria-label="Line of what 100 of the chosen currency was worth in zloty, 2019 to 2026"></svg>
+<label for="month" style="font-weight:700">Slide to travel</label>
+<input type="range" id="month" min="0" max="95" value="38">
+<div class="ends"><span>January 2019</span><span>December 2026</span></div>
+<button class="btn full" id="ride" type="button" style="margin-top:14px">Take the whole trip</button>
+<p class="src">Monthly average rates from the National Bank of Poland, inflation from Eurostat. The same data as my dashboard.</p></div>
+</div></section>
+<section class="fun sand2 pad sec" id="shoes"><div class="in two">
+<div><h2>Pick a <i>pair</i></h2><p class="lead">Quick break from money. Tap the shoes you would wear, and I'll tell you what kind of data person you are.</p>
+<div class="out" id="shoeout" aria-live="polite"><p>Go on, choose. There are six pairs with a heart.</p></div></div>
+<div class="spots" id="shoespots"><img src="images/shoes.jpg" alt="Six pairs of heels and loafers laid out in a circle"><button class="spot" type="button" aria-pressed="false" aria-label="Chunky black loafers" data-i="0" style="left:53%;top:51%">♥</button><button class="spot" type="button" aria-pressed="false" aria-label="Burgundy heels" data-i="1" style="left:84%;top:53%">♥</button><button class="spot" type="button" aria-pressed="false" aria-label="Cream heels" data-i="2" style="left:21%;top:63%">♥</button><button class="spot" type="button" aria-pressed="false" aria-label="Brown stitched loafers" data-i="3" style="left:49%;top:80%">♥</button><button class="spot" type="button" aria-pressed="false" aria-label="Snake print loafers" data-i="4" style="left:37%;top:24%">♥</button><button class="spot" type="button" aria-pressed="false" aria-label="Black heels" data-i="5" style="left:78%;top:68%">♥</button></div>
+</div><button class="hh" type="button" aria-label="A hidden heart" style="left:3%;bottom:18px">♥</button></section>
+
+<section class="case p pad"><div class="in">
+<div><h2><b>Alerts</b><i>money laundering</i></h2>
+<strong class="big">9.5 million</strong>
+<p style="margin-top:4px">synthetic bank payments searched.</p>
+<p>SQL rules and a machine learning model look for signs of laundering. On months the model had never seen, 85% of its top 1,000 alerts were real.</p>
+<div class="btns"><a class="btn full" href="https://github.com/Judy-u/aml-transaction-monitoring">See the code</a></div></div>
+<figure><div class="lap"><img src="images/aml.png" width="1300" height="733" alt="Power BI dashboard of money laundering alerts by week, pattern and source"></div><div class="base"></div></figure>
+</div></section>
+
+<section class="play pad" id="game"><div class="in">
+<h2>Catch the <i>launderer</i></h2>
+<p class="lead">One of these three accounts is moving dirty money. Which one would you stop?</p>
+<div class="accts" id="accts"></div>
+<div class="say" id="say" aria-live="polite"></div>
+<p class="src">Made-up accounts, based on patterns from my project. My results come from synthetic data, so no real customers were involved.</p>
+</div></section>
+<section class="fun wineb pad sec" id="perfume"><div class="in two">
+<div class="flash hide" id="flash"><img src="images/perfume.jpg" alt="Nine perfume bottles and one mug on a white sheet"></div>
+<div><h2>The perfume <i>test</i></h2><p class="lead">You get three seconds to look at the bottles. Then tell me how many you saw. No counting, just your gut.</p>
+<div class="btns"><button class="btn full" id="look" type="button">Show me</button></div>
+<div id="guessing" hidden><p class="guess" id="gnum">15</p><label for="grange">How many bottles?</label><input type="range" id="grange" min="1" max="30" value="15"><button class="btn full" id="lock" type="button">Lock it in</button></div>
+<div class="out" id="pout" aria-live="polite" hidden></div></div>
+</div></section>
+
+<section class="case g pad"><div class="in">
+<div><h2><b>Thesis</b><i>now a live app</i></h2>
+<strong class="big">97.8% to 79.3%</strong>
+<p style="margin-top:4px">I chose the lower score on purpose.</p>
+<p>The app estimates depression risk in students. The first model leaned on one question closely tied to depression itself, so I removed it. The result relies on study and daily life. It is a student project, not a medical tool.</p>
+<div class="btns"><a class="btn full" href="https://student-risk-checker.streamlit.app">Try the live app</a><a class="btn" href="https://github.com/Judy-u/student-depression-risk-prediction">See the code</a></div></div>
+<figure class="fon"><img src="images/app.png" width="780" height="1410" alt="The Student Depression Risk Checker app on a phone"></figure>
+</div></section>
+</div>
+
+<section class="story pad" id="story"><div class="in">
+<h2>From Nigeria <i>to Łódź</i></h2>
+<div class="road" id="road" tabindex="0" role="group" aria-label="My story, scroll sideways">
+<article><b>Nigeria</b><h3>It starts with computers</h3><p>I begin a computer science degree at Babcock University.</p></article>
+<article><b>2024</b><h3>New country</h3><p>I move to Poland on an exchange, to AHE in Łódź, and stay to finish my degree.</p></article>
+<article><b>2025</b><h3>Following the money</h3><p>I become a financial crime analyst and review more than 1,000 transactions a day. I also build web pages as an intern at DrPaper.ai.</p></article>
+<article><b>Winter</b><h3>Falling for data</h3><p>Two internships at Future Interns: first data science, then machine learning.</p></article>
+<article class="shot"><img src="images/graduation.jpg" alt="Judith on graduation day in Łódź"></article>
+<article><b>2026</b><h3>Graduate</h3><p>I defend my thesis on depression risk in students. By day I handle about 500 invoices a week in accounts payable.</p></article>
+<article><b>Now</b><h3>Three projects, one live app</h3><p>I turn my evenings into projects that people can open, use and play with.</p></article>
+<article><b>Next</b><h3>Something with you?</h3><p>I always want to hear about an interesting problem.</p><a href="#contact">Say hello</a></article>
+</div>
+<div class="row" style="margin-top:14px"><button class="pick" type="button" id="prev">Back</button><button class="pick" type="button" id="next">Next chapter</button></div>
+</div></section>
+
+<section class="about pad sec" id="about"><div class="in hello" style="display:grid">
+<h2 class="side">About me</h2>
+<div><h2 class="top">Hello, <i>I'm <span class="nm">Judith</span></i></h2>
+<p class="lead">I like finding out what is really going on. A strange payment, a price that jumps, a score that looks too good: I want to know why. That curiosity took me from a computer science class in Nigeria to financial crime, and then to data in Poland.</p>
+<div class="toggle" id="mode"><button class="pick" type="button" data-m="0" aria-pressed="true">Office me</button><button class="pick" type="button" data-m="1" aria-pressed="false">Off-duty me</button></div>
+<div class="side2" data-side="0"><dl class="line">
+<div><dt>Who I am</dt><dd>A computer science graduate. I started at Babcock University in Nigeria in 2022, moved to Poland in 2024 and finished at AHE Łódź in 2026.</dd></div>
+<div><dt>What I've done</dt><dd>As a financial crime analyst I checked customers and reviewed transactions, and I uncovered a fraud pattern that ran across several accounts. Now I work in accounts payable, where one wrong digit is somebody's money.</dd></div>
+<div><dt>How I work</dt><dd>I ask where a number comes from before I use it. I test my own results. And I explain things so that nobody has to nod politely.</dd></div>
+<div><dt>Where I'm focused</dt><dd>Data in tech: collecting it, questioning it, and building something useful with it. I'm in the Women Go Tech programme, on the Data Analytics track.</dd></div></dl>
+<img class="photo" src="images/judy.jpg" alt="Judith, hands on hips, in glasses and a burgundy top"></div>
+<div class="side2" data-side="1" hidden><dl class="line">
+<div><dt>Two names</dt><dd>Judith on paper, Judy to my friends. You have to earn the second one. The test is further down.</dd></div>
+<div><dt>You'd never guess</dt><dd>I love to eat. You can't tell by looking at me, but put a dish I've never tried on the table and I'm there first.</dd></div>
+<div><dt>My glasses have a secret</dt><dd>There is nothing wrong with my eyes. I just love glasses, and I think they suit my face. Count the pairs on this page.</dd></div>
+<div><dt>Strict, but playful</dt><dd>I'm serious about my work and strict about getting it right. The rest of the time, I play. You are scrolling through the proof.</dd></div>
+<div><dt>Soft spots</dt><dd>Perfume, pointed heels and a good bag. I see no reason why someone who loves SQL can't love those too.</dd></div>
+<div><dt>A bright confession</dt><dd>This whole page is pink and burgundy, but I love yellow. I'm just a little scared to call it my favourite, because it's so bright. My bag gave me away.</dd></div>
+<div><dt>I finish things</dt><dd>I'm a bit of a perfectionist. I love it when everything goes to plan, and I hate disappointment. So once I set my mind to something, I see it through.</dd></div>
+<div><dt>What keeps me going</dt><dd>Faith, a good quote on the wall, and the belief that what is meant for me will find me. I still do the work while I wait.</dd></div></dl>
+<div class="pics"><img src="images/flowers.jpg" alt="Judith in a mirror under pink hanging flowers" style="object-position:50% 80%"><img src="images/kiss.jpg" alt="Judith in round glasses with a yellow handbag" style="object-position:50% 40%"></div></div>
+</div></div><button class="hh" type="button" aria-label="A hidden heart" style="right:3%;top:20px">♥</button></section>
+<div class="nums" id="nums">
+<p><b data-n="1000" data-a="+">1,000+</b>transactions reviewed a day as a financial crime analyst</p>
+<p><b data-n="1500">1,500</b>invoices handled in my busiest weeks</p>
+<p><b data-n="9.5" data-a="m">9.5m</b>payments searched for money laundering in one project</p>
+<p><b data-n="2">2</b>countries, one degree, and a thesis graded 100</p>
+</div>
+<section class="fun dark pad sec" id="lessons"><div class="in two">
+<div><h2>What data <i>taught me</i></h2><div style="margin-top:28px">
+<details open><summary>The best score can be the worst answer</summary><p>My thesis model scored 97.8%. Then I found that it leaned on one question. Without it, the score was 79.3%, and I trusted the model more. I put the honest one online.</p></details>
+<details><summary>You can be 99.9% right and still useless</summary><p>In my money laundering data, only about 1 payment in 1,000 is dirty. A system that never raises an alarm is right 99.9% of the time, and catches nobody. So I count what gets caught.</p></details>
+<details><summary>Look at the habit, not the number</summary><p>Normal and suspicious cash withdrawals had almost the same average amount. The giveaway was the history: accounts that rarely used cash, and suddenly could not stop.</p></details>
+<details><summary>Always check that your source is alive</summary><p>The older inflation table stopped updating in December 2025. I noticed, found the new one, and my dashboard kept working.</p></details>
+</div></div>
+<img src="images/desk.jpg" alt="Half open laptop glowing pink and red in the dark" style="width:100%;max-height:760px;object-fit:cover">
+</div><button class="hh" type="button" aria-label="A hidden heart" style="right:4%;top:22px">♥</button></section>
+
+<section class="cards pad" id="skills"><div class="in"><h2>Skills, <i>in plain words</i></h2>
+<p class="lead">No tech talk needed. Tap a card to turn it over.</p>
+<div class="flips"><button class="flip" type="button" aria-pressed="false"><span><span class="front">Python</span><span class="back">I write instructions, and the computer does the boring work. Like opening 2,000 files while I get on with something fun.</span></span></button>
+<button class="flip" type="button" aria-pressed="false"><span><span class="front">SQL</span><span class="back">A way to ask a giant table a question. “Who paid us twice last month?” Answer in seconds.</span></span></button>
+<button class="flip" type="button" aria-pressed="false"><span><span class="front">Machine learning</span><span class="back">Show a computer thousands of past examples until it can make a good guess about a new one.</span></span></button>
+<button class="flip" type="button" aria-pressed="false"><span><span class="front">Power BI</span><span class="back">I turn a wall of numbers into a picture you understand before your coffee gets cold.</span></span></button>
+<button class="flip" type="button" aria-pressed="false"><span><span class="front">REST APIs</span><span class="back">A waiter for data. I place an order, and a bank’s computer brings back today’s exchange rates.</span></span></button>
+<button class="flip" type="button" aria-pressed="false"><span><span class="front">Streamlit</span><span class="back">It turns my code into a small website, so you can click buttons and never see the code.</span></span></button>
+</div></div></section>
+<section class="fun sand2 pad sec" id="bag"><div class="in two">
+<div class="spots" id="bagspots" style="max-width:400px"><img src="images/bag.jpg" alt="White handbag with perfume, lip gloss and a compact spilling out"><button class="spot" type="button" aria-pressed="false" aria-label="Zip" data-i="0" style="left:66%;top:53%">♥</button><button class="spot" type="button" aria-pressed="false" aria-label="Lip gloss" data-i="1" style="left:63%;top:33%">♥</button><button class="spot" type="button" aria-pressed="false" aria-label="Compact" data-i="2" style="left:43%;top:25%">♥</button><button class="spot" type="button" aria-pressed="false" aria-label="Perfume" data-i="3" style="left:36%;top:48%">♥</button><button class="spot" type="button" aria-pressed="false" aria-label="Chain" data-i="4" style="left:18%;top:20%">♥</button></div>
+<div><h2>What's in <i>the bag?</i></h2><p class="lead">Every good bag is a toolkit. Tap each thing to see what it does for a data analyst.</p>
+<div class="out" id="bagout" aria-live="polite"><p>Five things to find.</p></div></div>
+</div></section>
+<section class="fun pink2 pad sec" id="memory"><div class="in"><h2>Find <i>the pairs</i></h2><p class="lead">Six pairs are hiding here. How few turns do you need?</p>
+<div class="mem" id="mem"></div><p class="lead" id="memsay" aria-live="polite">Turns: 0</p></div><button class="hh" type="button" aria-label="A hidden heart" style="right:5%;bottom:20px">♥</button></section>
+<section class="fun wineb pad sec" id="friend"><div class="in"><h2>Can you call me <i>Judy?</i></h2>
+<p class="lead">On paper I'm Judith. Only friends call me Judy. Answer eight questions and get at least five right, and you're in. Scrolling back to peek is allowed.</p>
+<div class="quiz" id="quiz"></div></div></section>
+<section class="pull pad" id="pull"><div class="in">
+<img src="images/hair.jpg" alt="Judith with long curly hair, eyes closed">
+<div class="deck"><div class="t start" id="card" aria-live="polite"><p><span class="nm">Judith</span></p></div></div>
+<div><h2>Need <i>a sign?</i></h2><p class="lead">These are the words on my wall. Take one for today.</p><div class="btns"><button class="btn" id="draw" type="button">Pull a card</button></div></div>
+</div></section>
+<section class="fun pink2 pad sec" id="cv"><div class="in two">
+<a href="Judith_Ohaji_CV.pdf"><img class="cvp" src="images/cv.png" alt="First page of Judith Ohaji's CV"></a>
+<div><h2>The serious <i>page</i></h2><p class="lead">All of it on two pages. Or read the 30-second version here.</p>
+<dl class="cvl"><div><dt>Now</dt><dd>Accounts Payable Assistant, about 500 invoices a week</dd></div>
+<div><dt>Before</dt><dd>Financial Crime Analyst, and intern in data science, machine learning and web development</dd></div>
+<div><dt>Degree</dt><dd>Computer Science, AHE Łódź, 2026. Thesis graded 100</dd></div>
+<div><dt>Tools</dt><dd>Python, SQL, Power BI, scikit-learn, Excel, Streamlit</dd></div></dl>
+<div class="btns"><a class="btn" href="Judith_Ohaji_CV.pdf">Open my CV</a><a class="btn" href="https://www.linkedin.com/in/judithohaji">See my LinkedIn</a></div></div>
+</div></section>
+<section class="fun hot2 pad sec" id="ring"><div class="in two">
+<div><h2>Your phone <i>is ringing</i></h2><p class="lead" id="callsay" aria-live="polite">It's your next favourite data analyst. What do you do?</p><div class="btns" id="callbtn"></div></div>
+<div class="call" id="call"><b>Judith Ohaji</b><p id="callsub">is calling…</p><div><button type="button" id="dec"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.400 11.400 0 0 0 3.600.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1 11.400 11.400 0 0 0 .57 3.600 1 1 0 0 1-.25 1z"/></svg></span>Decline</button><button type="button" id="acc"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.400 11.400 0 0 0 3.600.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1 11.400 11.400 0 0 0 .57 3.600 1 1 0 0 1-.25 1z"/></svg></span>Accept</button></div></div>
+</div><button class="hh" type="button" aria-label="A hidden heart" style="left:48%;bottom:14px">♥</button></section>
+</main>
+<button class="hunt" id="hunt" type="button" aria-label="Hidden hearts"><i>Hidden hearts </i><span>♥</span> <b id="hc">0 of 5</b></button><div class="toast" id="toast" role="status" hidden></div>
+
+<footer class="bye pad" id="contact"><div class="in">
+<button class="kiss" id="kiss" type="button"><img src="images/kiss.jpg" alt="Judith blowing a kiss in front of festive lights" style="object-position:50% 30%"><em>Catch a kiss</em></button>
+<div><h2>Let's<i>Connect</i></h2>
+<p>LinkedIn is the best place to reach me.</p>
+<div class="btns"><a class="btn full" href="https://www.linkedin.com/in/judithohaji">LinkedIn</a><a class="btn" href="https://github.com/Judy-u">GitHub</a></div></div>
+</div></footer>
+<script>
+{
+// Swap the cards between their places. Pictures swap with pictures, quotes with quotes.
+const slot=t=>[...t.classList].find(c=>/^s\d$/.test(c));
+const mix=list=>{const was=list.map(slot),by=1+Math.floor(Math.random()*(list.length-1));
+list.forEach((t,i)=>t.classList.replace(was[i],was[(i+by)%list.length]))};
+const all=[...document.querySelectorAll('.t:not(.s1)')];
+document.getElementById('shuffle').addEventListener('click',()=>{mix(all.filter(t=>t.dataset.g));mix(all.filter(t=>!t.dataset.g))});
+}
+
+// Drag the wall with a mouse
+{
+let top=8;
+for(const t of document.querySelectorAll('.wall .t:not(.s1)')){
+t.addEventListener('dragstart',e=>e.preventDefault());
+t.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button)return;
+const w=t.parentElement.getBoundingClientRect(),b=t.getBoundingClientRect(),dx=e.clientX-b.left,dy=e.clientY-b.top;
+t.setPointerCapture(e.pointerId);t.classList.add('held');
+const move=m=>{t.style.setProperty('--x',(m.clientX-dx-w.left)/w.width*100+'%');t.style.setProperty('--y',(m.clientY-dy-w.top)/w.height*100+'%')};
+const end=()=>{t.classList.remove('held');t.style.zIndex=5;t.removeEventListener('pointermove',move)};
+t.addEventListener('pointermove',move);t.addEventListener('lostpointercapture',end,{once:true})})}
+document.getElementById('shuffle').addEventListener('click',()=>document.querySelectorAll('.wall .t').forEach(t=>t.removeAttribute('style')));
+}
+// Money time machine
+{
+const D={"EUR":[4.295,4.318,4.299,4.288,4.298,4.265,4.26,4.345,4.354,4.303,4.288,4.272,4.251,4.279,4.439,4.543,4.53,4.441,4.451,4.402,4.473,4.543,4.5,4.479,4.536,4.498,4.599,4.566,4.528,4.503,4.564,4.569,4.568,4.594,4.651,4.616,4.552,4.551,4.756,4.649,4.647,4.643,4.774,4.724,4.744,4.807,4.695,4.684,4.699,4.743,4.691,4.639,4.534,4.462,4.443,4.46,4.598,4.513,4.4,4.332,4.365,4.328,4.307,4.303,4.28,4.32,4.282,4.293,4.277,4.317,4.335,4.271,4.247,4.174,4.182,4.266,4.254,4.265,4.255,4.263,4.259,4.249,4.239,4.225,4.213,4.217,4.272,4.253,4.242,4.258,4.318,4.311,4.345,4.381,4.426,4.446],"GBP":[4.847,4.946,5.008,4.973,4.93,4.787,4.735,4.745,4.879,4.916,5.001,5.042,5.005,5.086,4.965,5.189,5.11,4.94,4.918,4.888,4.919,5.012,5.019,4.942,5.085,5.154,5.356,5.28,5.251,5.243,5.329,5.356,5.331,5.42,5.488,5.437,5.453,5.434,5.684,5.56,5.467,5.414,5.62,5.593,5.428,5.518,5.403,5.388,5.328,5.354,5.32,5.265,5.21,5.199,5.175,5.195,5.335,5.199,5.055,5.027,5.084,5.065,5.036,5.024,5.001,5.105,5.076,5.044,5.089,5.168,5.198,5.158,5.06,5.024,4.996,4.997,5.039,5.022,4.919,4.927,4.901,4.876,4.816,4.827,4.853,4.845,4.93,4.89,4.899,4.929,5.057,5.035,5.064,5.198,5.298,5.319],"USD":[3.761,3.805,3.801,3.814,3.843,3.778,3.797,3.906,3.955,3.895,3.88,3.844,3.832,3.921,4.014,4.182,4.16,3.945,3.886,3.72,3.793,3.861,3.802,3.681,3.729,3.718,3.864,3.816,3.726,3.74,3.86,3.882,3.88,3.96,4.079,4.085,4.02,4.014,4.315,4.295,4.394,4.386,4.687,4.666,4.788,4.889,4.603,4.425,4.356,4.427,4.384,4.23,4.176,4.116,4.019,4.088,4.303,4.271,4.069,3.973,4.002,4.01,3.964,4.011,3.959,4.015,3.949,3.899,3.851,3.958,4.086,4.076,4.101,4.009,3.87,3.803,3.77,3.703,3.64,3.667,3.629,3.65,3.669,3.611,3.589,3.566,3.697,3.636,3.633,3.699,3.78,3.719,3.774,3.91,4.001,4.125],"inf":[0.6,1.3,1.7,2.1,2.2,2.4,2.6,2.6,2.4,2.4,2.5,3.0,3.7,4.0,3.8,2.9,3.5,3.8,3.6,3.7,3.8,3.8,3.7,3.4,3.7,3.7,4.3,5.1,4.6,4.2,4.7,5.1,5.6,6.4,7.4,8.0,8.7,8.0,10.3,11.4,12.8,14.2,14.2,14.7,15.7,16.4,16.1,15.4,15.8,17.2,15.2,14.0,12.4,11.0,10.3,9.5,7.7,6.3,6.3,6.2,4.6,3.6,2.7,3.0,2.8,2.9,4.0,4.0,4.3,4.3,4.0,3.8,4.3,4.4,4.4,3.7,3.6,3.4,2.9,2.8,2.9,2.8,2.6,2.6,2.5,2.5,3.2,3.4,3.3,3.0,3.1,3.5,4.0,3.7,3.7,null]};
+const $=i=>document.getElementById(i),M=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const word={EUR:'euros',GBP:'pounds',USD:'dollars'};
+let c='EUR',timer=0;
+const say=i=>{const y=2019+Math.floor(i/12),m=i%12+1,k=y*100+m;
+if(k===202203&&c!=='USD')return c==='GBP'?'You found a record. On its highest day this month, one pound cost 6.02 złoty. Russia’s full-scale invasion of Ukraine had just begun.':'You found a record. On its highest day this month, one euro cost 4.96 złoty. Russia’s full-scale invasion of Ukraine had just begun.';
+if(k===202302)return 'Shopping hurts: prices in Poland are 17.2% higher than a year ago. That is the peak in this data.';
+const f=D.inf[i];if(f===null)return 'Inflation for this month is not published yet.';
+const p='Prices in Poland are '+f+'% higher than a year ago. ';
+return p+(f>=10?'Your weekly shop feels it.':f>=5?'You start to notice at the till.':'A calm month for your shopping basket.')};
+const draw=()=>{const i=+$('month').value,s=$('graph'),w=s.clientWidth,h=s.clientHeight,v=D[c],lo=Math.min(...v),hi=Math.max(...v);
+const X=n=>8+n/95*(w-16),Y=n=>h-24-(n-lo)/(hi-lo)*(h-60);
+s.innerHTML='<path d="M'+v.map((n,k)=>X(k).toFixed(1)+' '+Y(n).toFixed(1)).join('L')+'" fill="none" stroke="#ffc3d9" stroke-width="3" stroke-linejoin="round"/><path d="M'+X(i)+' 0V'+h+'" stroke="#fff" stroke-opacity=".45"/><circle cx="'+X(i)+'" cy="'+Y(v[i])+'" r="11" fill="#f0408c" stroke="#fff" stroke-width="3"/>';
+const when=M[i%12]+' '+(2019+Math.floor(i/12));
+$('now').textContent=Math.round(v[i]*100)+' złoty';$('when').textContent='for 100 '+word[c]+' in '+when;$('note').textContent=say(i);
+$('month').setAttribute('aria-valuetext',when)};
+const stop=()=>{clearInterval(timer);timer=0;$('ride').textContent='Take the whole trip'};
+$('month').addEventListener('input',()=>{stop();draw()});
+$('cur').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;c=b.dataset.c;for(const x of $('cur').children)x.setAttribute('aria-pressed',x===b);draw()});
+$('ride').addEventListener('click',()=>{if(timer)return stop();$('month').value=0;draw();$('ride').textContent='Stop here';
+timer=setInterval(()=>{const m=$('month');if(+m.value>=95)return stop();m.value=+m.value+1;draw()},140)});
+const ro=new ResizeObserver(draw);ro.observe($('graph'));draw();
+}
+// Catch the launderer
+{
+const R=[
+{a:[['Account A',[['Salary','+6,200'],['Rent','-2,400'],['Groceries','-310'],['Phone bill','-45']]],
+['Account B',[['New sender','+4,800'],['Another new sender','+5,100'],['Another new sender','+4,650'],['Another new sender','+4,900']]],
+['Account C',[['Best friend','+40'],['Best friend','+40'],['Best friend','+35'],['Pizza place','-75']]]],y:1,
+w:'Four strangers, four similar amounts, one week. That is called structuring: one big sum is split up so that nobody looks twice. My rule for this caught 75% of these payments.'},
+{a:[['Account A',[['Cash, every Friday','-150'],['Cash, every Friday','-150'],['Cash, every Friday','-150'],['For the past year','same habit']]],
+['Account B',[['Cash, once','-300'],['Airport café','-28'],['Hotel','-540'],['Holiday photos','priceless']]],
+['Account C',[['Cash, Monday','-160'],['Cash, Tuesday','-150'],['Cash, twice Wednesday','-310'],['Cash before this week','never']]]],y:2,
+w:'The amounts are normal. The change in habit is not. This account never used cash, then could not stop. My rule for this found 58 of the 85 laundering accounts.'},
+{a:[['Account A',[['In from 5 people','+9,400'],['Out to 5 others','-9,350'],['Time between','2 hours'],['Left in account','50']]],
+['Account B',[['Grandma','+50'],['Uncle','+100'],['Cousin','+30'],['Message','happy birthday']]],
+['Account C',[['Bakery customers','+640'],['Flour and butter','-220'],['Bakery customers','+710'],['Oven repair','-380']]]],y:0,
+w:'Money that only passes through is a classic sign: gather it, then scatter it again. A machine learning model helped me here. It caught some of all 17 laundering patterns in the data.'}];
+const box=document.getElementById('accts'),say=document.getElementById('say');let n=0,score=0;
+const el=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e};
+const deal=()=>{say.replaceChildren(el('p','Case '+(n+1)+' of 3. Trust your gut and tap an account.'));
+box.replaceChildren(...R[n].a.map(([name,rows],i)=>{const b=el('button','');b.type='button';b.className='acct';b.append(el('b',name));
+for(const [l,v] of rows){const s=el('span','');s.append(el('span',l),el('span',v));s.children[0].style.cssText=s.children[1].style.cssText='border:0;padding:0;display:block';s.children[1].style.whiteSpace='nowrap';b.append(s)}
+b.addEventListener('click',()=>pick(i));return b}))};
+const pick=i=>{const r=R[n],ok=i===r.y;if(ok)score++;
+[...box.children].forEach((b,k)=>{b.disabled=true;b.classList.add(k===r.y?'yes':'no')});
+const p=el('p','');p.append(el('strong',ok?'Caught!':'It was '+r.a[r.y][0]+'.'),r.w);
+const next=el('button',n<2?'Next case':'See my score');next.type='button';next.className='btn full';next.id='nextcase';
+next.addEventListener('click',()=>{if(++n<3)return deal();
+const q=el('p','');q.append(el('strong','You caught '+score+' of 3.'),score===3?'You have the eye. In my project, I taught a computer to do this across 9.5 million payments.':'Harder than it looks! In my project, I taught a computer to do this across 9.5 million payments.');
+const again=el('button','Play again');again.type='button';again.className='btn full';again.addEventListener('click',()=>{n=score=0;deal()});say.replaceChildren(q,again)});
+say.replaceChildren(p,next)};
+deal();
+}
+// Story, flip cards, pull a card, kisses
+{
+const road=document.getElementById('road'),go=d=>road.scrollBy({left:d*330,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+document.getElementById('prev').addEventListener('click',()=>go(-1));document.getElementById('next').addEventListener('click',()=>go(1));
+for(const f of document.querySelectorAll('.flip')){const show=()=>{const on=f.getAttribute('aria-pressed')==='true';f.querySelector('.front').setAttribute('aria-hidden',on);f.querySelector('.back').setAttribute('aria-hidden',!on)};
+show();f.addEventListener('click',()=>{f.setAttribute('aria-pressed',f.getAttribute('aria-pressed')!=='true');show()})}
+const Q=[['Do not worry about anything; instead, pray about everything.','Philippians 4:6','verse'],["I get everything I want 'cause I attract it",'just like magic, Ariana Grande','lyric'],['If it’s meant for you, it will find its way to you.','','white'],['Relax diva, you’re going to be great.','','sand'],['Focus. You are not stupid.','','black'],['Dream big.','','verse'],['I have to be successful, because I love expensive things.','','white'],['I Excel at everything.','Yes, the spreadsheet too','lyric'],['She’s not just pretty code, she’s the whole program.','','black']];
+const colours={verse:['#f29abd','#160a0e'],lyric:['#fbc6d8','#160a0e'],white:['#fff','#160a0e'],sand:['#e7dfd3','#8a4a30'],black:['#0b0a0b','#fff']};
+let left=[];const card=document.getElementById('card');
+document.getElementById('draw').addEventListener('click',e=>{if(!left.length)left=[...Q].sort(()=>Math.random()-.5);const [q,by,k]=left.pop(),p=document.createElement('p');
+if(by){const s=document.createElement('small');s.textContent=by;p.append(s)}p.append(q);
+card.classList.remove('start','pop');void card.offsetWidth;card.classList.add('pop');[card.style.background,card.style.color]=colours[k];card.replaceChildren(p);e.target.textContent='Pull another'});
+const kiss=document.getElementById('kiss');
+kiss.addEventListener('click',()=>{for(let i=0;i<9;i++){const h=document.createElement('span');h.className='heart';h.textContent='♥';h.setAttribute('aria-hidden','true');h.style.cssText='font-size:'+(22+Math.random()*34)+'px;--dx:'+(Math.random()*260-90)+'px;--r:'+(Math.random()*80-40)+'deg;animation-delay:'+i*70+'ms';h.addEventListener('animationend',()=>h.remove());kiss.append(h)}});
+}
+// Progress, hidden hearts, names
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const mk=(tag,text,cls)=>{const e=document.createElement(tag);e.textContent=text||'';if(cls)e.className=cls;return e};
+const btn=(text,fn,cls='btn full')=>{const b=mk('button',text,cls);b.type='button';b.addEventListener('click',fn);return b};
+const rain=()=>{if(calm)return;for(let i=0;i<34;i++){const h=mk('span','♥','rain');h.setAttribute('aria-hidden','true');h.style.cssText='left:'+Math.random()*98+'vw;font-size:'+(18+Math.random()*34)+'px;animation-delay:'+Math.random()*1.4+'s';h.addEventListener('animationend',()=>h.remove());document.body.append(h)}};
+const keep={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}}};
+const befriend=()=>document.querySelectorAll('.nm').forEach(n=>n.textContent='Judy');
+if(keep.get('friend'))befriend();
+{
+const bar=document.getElementById('bar'),go=()=>bar.style.transform='scaleX('+scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+')';
+addEventListener('scroll',go,{passive:true});go();
+const toast=document.getElementById('toast');let t=0,n=0;
+const tell=x=>{toast.textContent=x;toast.hidden=false;clearTimeout(t);t=setTimeout(()=>toast.hidden=true,6000)};
+document.getElementById('hunt').addEventListener('click',()=>tell(n<5?'Five little hearts are hiding on this page. Tap the ones you find. '+(5-n)+' to go.':'You found them all. I like how you look at things.'));
+document.querySelectorAll('.hh').forEach(h=>h.addEventListener('click',()=>{if(h.classList.contains('got'))return;h.classList.add('got');document.getElementById('hc').textContent=++n+' of 5';
+tell(n<5?['','You found one! You notice details.','Two. Good eyes.','Three. You are not skimming, are you?','Four. One left!'][n]:'All five! You notice what other people scroll past. We would get along.');if(n===5)rain()}));
+}
+// Numbers count up
+if(!calm){const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){io.disconnect();
+document.querySelectorAll('#nums b').forEach(b=>{const end=+b.dataset.n,last=b.textContent,t0=performance.now();const step=t=>{const p=Math.min(1,(t-t0)/1200),v=end*(1-(1-p)**3);b.textContent=p<1?(end%1?v.toFixed(1):Math.round(v).toLocaleString('en-GB'))+(b.dataset.a||''):last;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)})}},{threshold:.4});io.observe(document.getElementById('nums'))}
+// Office me, off-duty me
+document.getElementById('mode').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;for(const x of b.parentElement.children)x.setAttribute('aria-pressed',x===b);document.querySelectorAll('[data-side]').forEach(d=>d.hidden=d.dataset.side!==b.dataset.m)});
+// Shoes and bag
+{
+const wire=(box,out,items,done)=>{const seen=new Set();box.querySelectorAll('.spot').forEach(b=>b.addEventListener('click',()=>{box.querySelectorAll('.spot').forEach(x=>x.setAttribute('aria-pressed',x===b));
+const [t,d]=items[b.dataset.i];seen.add(b.dataset.i);out.replaceChildren(mk('b',t),mk('p',d+(done&&seen.size===items.length?' '+done:'')))}))};
+const $=i=>document.getElementById(i);
+wire($('shoespots'),$('shoeout'),[
+['The builder','Sturdy, and ready for anything. You build the pipes that bring the data in, and you are the reason everything still works on Monday.'],
+['The storyteller','You found the burgundy pair, so we have the same taste. You can turn a boring table into a story people repeat at lunch.'],
+['The detective','A single mark on cream shoes, and you spot it from across the room. You see one strange number in ten thousand, and you will not sleep until you know why.'],
+['The engineer','Every stitch is in its place. You love a clean system, and you label your folders.'],
+['The wild card','Snake print, on a loafer. You ask the question nobody else thought of. Half your ideas are odd. The other half change the project.'],
+['The closer','Sharp and straight to the point. You do not want 40 slides. You want the answer, and you want it on one page.']]);
+wire($('bagspots'),$('bagout'),[
+['The zip is quality control','A bag that does not close loses things. So does data. I check for missing values and repeats before anything leaves my hands.'],
+['The lip gloss is the finish','It goes on last, and it is the first thing people see. When the numbers are right, I make the chart shine.'],
+['The compact is the honest mirror','I look at my own work before anyone else does. That is how I caught my thesis model leaning on one question.'],
+['The perfume is what stays','Nobody remembers row 4,812. They remember one clear chart. I make sure they leave with it.'],
+['The chain is what I follow','Money moves link by link, and it always leaves a trail. In my laundering project I followed 9.5 million payments to see where they led.']],'That is all five. You packed the whole bag!');
+}
+// Perfume guess
+{
+const $=i=>document.getElementById(i),REAL=9;
+$('look').addEventListener('click',()=>{$('look').disabled=true;$('pout').hidden=true;$('guessing').hidden=true;$('flash').classList.remove('hide');let n=3;$('look').textContent='3';
+const t=setInterval(()=>{if(--n)return $('look').textContent=n;clearInterval(t);$('flash').classList.add('hide');$('look').hidden=true;$('guessing').hidden=false},1000)});
+$('grange').addEventListener('input',e=>$('gnum').textContent=e.target.value);
+$('lock').addEventListener('click',()=>{const g=+$('grange').value,d=Math.abs(g-REAL);$('flash').classList.remove('hide');$('guessing').hidden=true;const o=$('pout');o.hidden=false;
+o.replaceChildren(mk('b',d===0?'Exactly 9. Who are you?':d<=2?'So close! There are 9.':g<REAL?'There are 9. More than you think!':'There are 9. A generous guess!'),mk('p','And one mug, which does not count. Sneaky data is my daily life. You just made an estimate from a quick sample. Analysts do this every day, and then we check it against the full data. That second step is the job.'),
+btn('Try again',()=>{o.hidden=true;$('look').hidden=false;$('look').disabled=false;$('look').textContent='Show me';$('flash').classList.add('hide')}))});
+}
+// Pairs
+{
+const P=[['graduation','graduation day'],['flowers','the flower mirror'],['kiss','the kiss'],['hair','the curls'],['shoes','the shoes'],['shelf','the perfumes']];
+const box=document.getElementById('mem'),say=document.getElementById('memsay');let open=[],turns=0,won=0,wait=false;
+const deal=()=>{open=[];turns=won=0;wait=false;say.textContent='Turns: 0';const c=[...P,...P];for(let i=c.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[c[i],c[j]]=[c[j],c[i]]}
+box.replaceChildren(...c.map(([f,name],i)=>{const b=mk('button','J');b.type='button';b.dataset.f=f;b.setAttribute('aria-label','Card '+(i+1)+', face down');
+const shut=()=>{b.textContent='J';b.setAttribute('aria-label','Card '+(i+1)+', face down')};
+b.addEventListener('click',()=>{if(wait||b.classList.contains('done')||open.some(o=>o.b===b))return;const im=new Image();im.src='images/'+f+'.jpg';im.alt='';b.replaceChildren(im);b.setAttribute('aria-label','Card '+(i+1)+': '+name);open.push({b,shut});
+if(open.length<2)return;turns++;say.textContent='Turns: '+turns;const [x,y]=open;
+if(x.b.dataset.f===y.b.dataset.f){x.b.classList.add('done');y.b.classList.add('done');open=[];if(++won===6){say.replaceChildren(turns<=10?'All six in '+turns+' turns. That memory belongs in a data team. ':'All six in '+turns+' turns. Found every one! ',btn('Play again',deal,'btn'));rain()}}
+else{wait=true;setTimeout(()=>{x.shut();y.shut();open=[];wait=false},900)}});return b}))};
+deal();
+}
+// Friend quiz
+{
+const Q=[
+['Where did I start my degree?',['Lithuania','Nigeria','Spain'],1,'Babcock University, in 2022.'],
+['My thesis model scored 97.8%. What did I do next?',['Framed it','Doubted it','Doubled it'],1,'Then I removed the question it leaned on and put the 79.3% version online.'],
+['How many invoices have I handled in my busiest weeks?',['150','1,500','15,000'],1,'And yes, I like Excel.'],
+['Which colour do I love, but find too bright to call my favourite?',['Orange','Red','Yellow'],2,'You saw the bag, didn’t you?'],
+['Finish my sentence: “I ... at everything.”',['laugh','Excel','arrive late'],1,'Spreadsheet joke. You are welcome.'],
+['What would you never guess by looking at me?',['I love to eat','I hate music','I am afraid of cats'],0,'New food, new delicacies. I will try it.'],
+['Why do I wear glasses?',['I can’t see without them','I just love them','They were a gift'],1,'My eyes are fine. I wear three different pairs on this page, purely for the look.'],
+['Data aside, what am I weak for?',['Perfume and heels','Golf','Camping'],0,'And a good bag.']];
+const box=document.getElementById('quiz');let n=0,ok=0;
+const ask=()=>{const [q,o,a,why]=Q[n],opts=mk('div','','opts'),after=mk('div');after.setAttribute('aria-live','polite');
+o.forEach((x,i)=>opts.append(btn(x,()=>{if(i===a)ok++;[...opts.children].forEach((b,k)=>{b.disabled=true;b.classList.add(k===a?'yes':'no')});
+const p=mk('p',(i===a?'Yes! ':'Not quite. ')+why);p.style.margin='18px 0';after.append(p,btn(n<7?'Next question':'Am I in?',()=>{n++<7?ask():end()}))},'')));
+box.replaceChildren(mk('p','Question '+(n+1)+' of 8'),mk('p',q,'q'),opts,after)};
+const end=()=>{if(ok<5){box.replaceChildren(mk('p',ok+' out of 8'),mk('p','It is still Judith to you.','q'),mk('p','For now! Have another look around the page and try again.'),(()=>{const b=btn('Try again',start);b.style.marginTop='22px';return b})());return}
+keep.set('friend','1');befriend();rain();
+const lab=mk('label','What should I call you?');lab.htmlFor='fname';const f=mk('input');f.id='fname';f.maxLength=24;f.autocomplete='off';
+const pass=mk('div','','pass'),who=mk('b','You');pass.append(mk('span','Official friend pass'),who,mk('span','may call me Judy. Valid forever.'));
+f.addEventListener('input',()=>who.textContent=f.value.trim()||'You');
+const again=btn('Play again',start,'btn');again.style.marginTop='20px';
+box.replaceChildren(mk('p',ok+' out of 8'),mk('p','You’re in. Call me Judy.','q'),mk('p','Look at the top of the page: my name just changed for you.'),lab,f,pass,again)};
+const start=()=>{n=ok=0;ask()};start();
+}
+// The call
+{
+const $=i=>document.getElementById(i),li=()=>{const a=mk('a','Message me on LinkedIn','btn');a.href='https://www.linkedin.com/in/judithohaji';return a};let no=0;
+$('acc').addEventListener('click',()=>{$('callsub').textContent='connected ♥';$('callsay').textContent='Good choice! I would love to hear what you are working on, and what your data is hiding.';$('callbtn').replaceChildren(li());$('dec').style.visibility=$('acc').style.visibility='hidden';rain()});
+$('dec').addEventListener('click',()=>{no++;$('callsub').textContent='is calling again…';$('callsay').textContent=['','Declined. She is calling back.','Declined again. She is very persistent. It is how she finds errors.','The decline button has left the building. Funny, that.'][no];
+if(no===2)$('dec').style.transform='scale(.6)';if(no>=3){$('dec').style.visibility='hidden';$('acc').focus()}});
+}
+</script>
+</body>
+</html>
