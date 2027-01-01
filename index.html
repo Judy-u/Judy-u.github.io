@@ -33,6 +33,8 @@ nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:non
 @media(hover:hover){nav a:hover{color:var(--pale)}}
 nav a:first-child{margin-right:auto;font:400 30px/1 var(--script);color:var(--pale)}
 
+.brief{display:flex;align-items:center;justify-content:center;min-height:46px;padding:4px 16px;background:var(--pale);color:var(--wine);font-weight:700}
+@media(hover:hover){.brief:hover{background:#fff}}
 .wall{position:relative;height:max(680px,calc(100svh - 52px));max-height:1000px;overflow:hidden;background:var(--red)}
 .t{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);container-type:size;overflow:hidden;box-shadow:0 10px 30px #16060b59;transition:left .7s,top .7s,width .7s,height .7s}
 .t img{width:100%;height:100%;object-fit:cover}
@@ -255,6 +257,7 @@ h1 b{font-size:min(20vw,120px)}h1 i{font-size:min(15vw,90px)}
 </head>
 <body>
 <header id="top">
+<a class="brief" href="summary.html">Short on time? Read the summary</a>
 <nav aria-label="Main"><a href="#top"><span class="nm">Judith</span></a><a href="#projects">Projects</a><a href="#about">About</a><a href="#friend">Play</a><a href="#cv">CV</a></nav>
 <div class="wall" id="wall">
 <div class="t s1"></div>

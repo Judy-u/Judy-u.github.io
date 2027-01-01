@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Judith Ohaji, summary</title>
+<meta name="description" content="A one-page summary of Judith Ohaji, data analyst in Poland: three projects, experience, tools and CV.">
+<meta property="og:title" content="Judith Ohaji, data analyst: one-page summary">
+<meta property="og:description" content="Three data projects, experience and tools, in under a minute.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://judy-u.github.io/summary.html">
+<meta property="og:image" content="https://judy-u.github.io/images/portrait.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..700&family=Montserrat:wght@400;500;700&display=swap">
+<style>
+:root{--wine:#3f0b1c;--red:#7d2540;--ink:#160a0e;--line:#dcc9cf;--serif:"Bodoni Moda",Didot,"Times New Roman",serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif}
+main{max-width:1020px;margin:auto;padding:clamp(24px,5vw,60px) 22px 48px}
+h1,h2,h3,p,dl,dd{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--wine);line-height:1.1}
+h1{font-size:clamp(42px,7vw,76px);letter-spacing:-.03em;line-height:1}
+h2{font-size:30px;margin:52px 0 6px}
+h3{font-size:24px;margin-bottom:6px}
+a{color:var(--red);font-weight:700;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+header{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:24px 56px;align-items:center}
+header img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.role{font-weight:700;color:var(--red);font-size:18px;margin-top:10px}
+.intro{font-size:18px;margin-top:16px;max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:1.5px solid var(--red);text-decoration:none}
+.btn.full{background:var(--red);color:#fff}
+@media(hover:hover){.btn:hover{background:var(--wine);color:#fff}}
+article,dl div{display:grid;grid-template-columns:240px minmax(0,1fr);gap:4px 36px;padding:22px 0;border-top:1px solid var(--line)}
+h2+article,h2+dl{margin-top:16px}
+.fig{font:500 46px/1 var(--serif);color:var(--red);letter-spacing:-.03em;font-variant-numeric:lining-nums}
+.fig span{display:block;font:500 14px/1.45 Montserrat,system-ui,sans-serif;letter-spacing:0;color:var(--ink);margin-top:8px}
+article p{max-width:38em}
+article a{display:inline-flex;align-items:center;min-height:44px;margin-right:22px}
+dl{margin:0}dl div{padding:14px 0}dt{font-weight:700;color:var(--red)}
+footer{border-top:1px solid var(--line);margin-top:44px;padding-top:16px}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:700px){
+header{grid-template-columns:minmax(0,1fr) 116px;gap:18px;align-items:start}
+header .more{grid-column:1/-1}.intro{margin-top:0;font-size:17px}
+h1{font-size:min(12.5vw,58px)}.role{font-size:16px}
+h2{margin-top:40px}
+article,dl div{grid-template-columns:minmax(0,1fr)}.fig{margin-bottom:12px}}
+@media(min-width:701px){header img{grid-column:2;grid-row:1/3}header .top{align-self:end}header .more{align-self:start}.intro{margin-top:0}}
+@media print{main{padding:0}body{font-size:12px}h1{font-size:44px}h2{margin:16px 0 0;font-size:20px}h3{font-size:16px}.fig{font-size:28px}.fig span{font-size:11px;margin-top:3px}.intro{font-size:13px}.role{font-size:14px}header{grid-template-columns:minmax(0,1fr) 120px}.btns{margin-top:10px}.btn{min-height:30px;padding:0 12px}.btn.full{background:none;color:var(--red)}h2+article,h2+dl{margin-top:8px}article,dl div{padding:7px 0;grid-template-columns:170px minmax(0,1fr)}article a{min-height:0}footer{display:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="top"><h1>Judith Ohaji</h1><p class="role">Data analyst in Łódź, Poland</p></div>
+<img src="images/portrait.jpg" width="680" height="850" alt="Judith in glasses and a burgundy top">
+<div class="more"><p class="intro">I take data from its raw source to something people can use, with Python, SQL, machine learning and Power BI. I have also investigated financial crime, so I'm used to large volumes and careful checking.</p>
+<div class="btns"><a class="btn full" href="Judith_Ohaji_CV.pdf">Open my CV</a><a class="btn" href="https://www.linkedin.com/in/judithohaji">LinkedIn</a><a class="btn" href="https://github.com/Judy-u">GitHub</a></div></div>
+</header>
+
+<section><h2>Three projects</h2>
+<article><p class="fig">85%<span>of the model's top 1,000 alerts were real</span></p>
+<div><h3>Money laundering alerts</h3><p>SQL rules and a machine learning model search 9.5 million synthetic bank payments. I tested the model on months it had never seen.</p><a href="https://github.com/Judy-u/aml-transaction-monitoring">See the dashboard and code</a></div></article>
+<article><p class="fig">2 APIs<span>feed one refreshable dashboard</span></p>
+<div><h3>Złoty and inflation</h3><p>Python collects exchange rates and Polish inflation since 2019 from the National Bank of Poland and Eurostat, checks them, and passes them to Power BI.</p><a href="https://github.com/Judy-u/zloty-inflation-dashboard">See the dashboard and code</a></div></article>
+<article><p class="fig">79%<span>accuracy, the honest score</span></p>
+<div><h3>Student depression risk</h3><p>My thesis, graded 100, is now a live app. The first model scored 97.8% but leaned on one question. I removed it and kept the lower, more useful result.</p><a href="https://student-risk-checker.streamlit.app">Try the app</a><a href="https://github.com/Judy-u/student-depression-risk-prediction">See the code</a></div></article>
+</section>
+
+<section><h2>Background</h2>
+<dl>
+<div><dt>Now</dt><dd>Accounts Payable Assistant at Sterling Outsourcing, about 500 invoices a week</dd></div>
+<div><dt>Before</dt><dd>Financial Crime Analyst at Sterling Outsourcing, 1,000+ transactions and cases a day with 98%+ accuracy. Internships in data science, machine learning and web development</dd></div>
+<div><dt>Education</dt><dd>Computer Science, AHE Łódź, 2026. Now in the Women Go Tech mentorship, Data Analytics track</dd></div>
+<div><dt>Tools</dt><dd>Python (Pandas, scikit-learn), SQL, Power BI, Excel, REST APIs, Streamlit, Git</dd></div>
+</dl></section>
+<footer><a href="./">See my full portfolio, with the stories and games</a></footer>
+</main>
+</body>
+</html>
